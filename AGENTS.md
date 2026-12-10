@@ -7,20 +7,18 @@ Operating notes for AI coding agents (Claude Code, Codex, Cursor, Copilot and ot
 See `README.md` for the project description.
 
 - Source: https://github.com/nirholas/market-capitalization-data
-- License: Other (see the LICENSE file)
+- License: proprietary, all rights reserved (see the LICENSE file)
 
 ## Repository layout
 
-- `README.md`
-- `LICENSE`
+- `README.md`: status and FAQ
+- `LICENSE`: proprietary, all rights reserved
+- Community files: `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, `SECURITY.md`, `.github/` templates
+- Metadata: `AGENTS.md`, `CLAUDE.md`, `CITATION.cff`, `llms.txt`, `llms-full.txt`
 
-## Setup
+## Setup and commands
 
-No package manifest is checked in. Follow the installation steps in `README.md`.
-
-## Commands
-
-No build, test or lint scripts are declared in the tree. Verify changes by running the project as `README.md` describes.
+This repository is a placeholder. It has no code, data, package manifest, build or tests, so there is nothing to set up or run.
 
 ## Conventions
 
